@@ -1,1 +1,12 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* Faz o padding e as borders CONTAREM dentro da largura/altura (evita overflow) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+
+margin: 0 !important;
+
+}

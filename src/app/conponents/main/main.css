@@ -1,0 +1,13 @@
+.main {
+width: 90% - 40px;
+min-height: 80vh;
+padding: 20px;
+background: rgb(44, 60, 60);
+}
+@media (max-width: 768px) {
+    .main {
+        padding: 5px;
+        text-align: center;
+    }
+
+}
