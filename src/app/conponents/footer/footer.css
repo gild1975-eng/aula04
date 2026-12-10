@@ -20,5 +20,37 @@ color: aliceblue;
 .link a:hover {
     color: rgb(106, 173, 223);
     
-    text-decoration: none;
+    }   
+
+    p {
+        padding: 0.5%;
+
+    }
+
+
+    @media (max-width: 768px) {
+        .footer {
+            font-size: 0.9rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .footer {
+            height: auto;
+            padding: 10px;
+            flex-direction: column;
+            text-align: center;
+        }
+   
+
+    .links {
+        gap: 5px;
+        flex-direction: column;
+
+    }
+
+    .links a {
+        margin: 0;
+    } 
+
 }
