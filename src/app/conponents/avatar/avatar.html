@@ -1,0 +1,12 @@
+<div class="avatar-container">
+
+    <!-- src serve para por o caminho da imagem , e o alt é para descrição  -->
+  <img src="img/avatar.png" [alt]="localNome" class="avatar" />
+
+
+  <span class="avatar-nome">{{ this.localNome }}</span>
+  
+  <!-- Evento de click -->
+  <button (click)="logout()">Sign Out</button>
+
+</div>
